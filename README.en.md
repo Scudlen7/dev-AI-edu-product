@@ -35,13 +35,15 @@ I defined the requirements, designed the approach, and verified the results. AI 
 - **A name collision.** A wrong object name can be corrected while keeping successful steps. If existing objects disappear unexpectedly, the app tries to [restore the previous snapshot](https://github.com/Scudlen7/AIGeoGebra/blob/e10eda92327f2751aee889e1c9c236c209f52f48/src/chat.ts#L238-L262).
 - **An edit without a new message.** The app [listens for changes on the board](https://github.com/Scudlen7/AIGeoGebra/blob/e10eda92327f2751aee889e1c9c236c209f52f48/src/App.tsx#L289-L292) so a saved session can retain both the original conversation and the latest drawing.
 
-### Follow-up evaluation
+### Slides 9–10 · Two versions, the same 100 problems
 
-On a [held-out set of 100 problems](https://github.com/Scudlen7/AIGeoGebra/blob/abc6a00fae951eb47ee31e96ff665bc76cf60bde/tests/eval/conclusions.md), the default agent passed the board checks on 78 problems. Eight of those answers failed the written review, leaving 70 that passed both checks. The EQ and EP example illustrates why the written explanation needs its own check.
+The EQ and EP example came from a separate session. To see how often the explanation went wrong, I tested both versions on [the same 100 held-out problems](https://github.com/Scudlen7/AIGeoGebra/blob/abc6a00fae951eb47ee31e96ff665bc76cf60bde/tests/eval/conclusions.md). The default agent passed the board checks on 78 problems. Eight of those explanations contained errors, leaving **70** that passed both checks. Slide 9 shows all eight examples.
+
+The candidate used **26.39%** fewer tokens per problem and passed both checks on **68** problems. This run left too much uncertainty about quality for me to switch versions. Open **六项指标详情** on slide 10 for the six metrics and their denominators. I reviewed false claims of completion after the run. The [public data](https://github.com/Scudlen7/AIGeoGebra/blob/abc6a00fae951eb47ee31e96ff665bc76cf60bde/tests/eval/agent-conclusions.csv) has no label for these claims.
 
 ## Presenting and offline use
 
-The nine slides take about six minutes. Slide 4 opens the platform in a new tab for a two-to-three-minute live demo. Return to the slides and press <kbd>→</kbd> to continue.
+The 11 slides take about six minutes. Slide 4 opens the platform in a new tab for a two-to-three-minute live demo. Return to the slides and press <kbd>→</kbd> to continue.
 
 | Action | Keys |
 | --- | --- |

@@ -35,13 +35,15 @@
 - **画错一步，要从头再画吗？** 对象名写错时，保留成功的步骤。原有对象意外消失时，程序尝试[恢复执行前的快照](https://github.com/Scudlen7/AIGeoGebra/blob/e10eda92327f2751aee889e1c9c236c209f52f48/src/chat.ts#L238-L262)。
 - **没有新消息，怎样记住学生刚拖过的点？** [监听画板变化](https://github.com/Scudlen7/AIGeoGebra/blob/e10eda92327f2751aee889e1c9c236c209f52f48/src/App.tsx#L289-L292)，把最新画板和当时的对话分别保存在同一条会话中。
 
-### 后续验证
+### 第 9–10 页 · 同一百道题，两个版本
 
-在[第三套 100 道新题的对照实验](https://github.com/Scudlen7/AIGeoGebra/blob/abc6a00fae951eb47ee31e96ff665bc76cf60bde/tests/eval/conclusions.md)中，默认版有 78 题的画板通过检查。其中 8 题的文字回答没有通过复核，最终有 **70 题**同时通过两项检查。画对图以后，仍然要看助手从图里读出了什么。
+EQ 和 EP 来自一次独立会话。为了看清类似的错误有多少，我让两个版本各答了[同一套 100 道新题](https://github.com/Scudlen7/AIGeoGebra/blob/abc6a00fae951eb47ee31e96ff665bc76cf60bde/tests/eval/conclusions.md)。默认版有 78 题通过画板检查，其中 8 题的讲解有误，最终 **70 题**两项都通过。第 9 页可以逐题查看这 8 个例子。
+
+候选版平均每题少用 **26.39%** 的 Token，最终通过 **68 题**。这次对照还不足以确认换版后能保持原来的质量，我保留了默认版。第 10 页的「六项指标详情」列出了统计口径和分母。模型误报完成率由事后复核补算，[公开逐题表](https://github.com/Scudlen7/AIGeoGebra/blob/abc6a00fae951eb47ee31e96ff665bc76cf60bde/tests/eval/agent-conclusions.csv)没有这项标签。
 
 ## 放映与离线使用
 
-[在线放映](https://scudlen7.github.io/dev-AI-edu-product/)共 9 页，讲述约 6 分钟。第 4 页在新标签页打开平台，留出两三分钟现场演示。切回汇报后按 <kbd>→</kbd>，接着看程序怎样处理作图错误。
+[在线放映](https://scudlen7.github.io/dev-AI-edu-product/)共 11 页，讲述约 6 分钟。第 4 页在新标签页打开平台，留出两三分钟现场演示。切回汇报后按 <kbd>→</kbd>，接着看程序怎样处理作图错误。
 
 | 操作 | 快捷键 |
 | --- | --- |
